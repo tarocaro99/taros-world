@@ -585,6 +585,12 @@ dialog.drawer[open]{animation:slide .5s var(--ease)}
 <script>
 /* ===================== DATA ===================== */
 const PROJECTS = [
+  { title:"Euphi", year:"2026", kind:"Web app, in testing", medium:"Screen", featured:true,
+    sub:"A date-planning app for the Bay Area. You found the person, now let’s make the night feel like a rom-com.",
+    blurb:"Dating right now is kind of exhausting, and most of us would honestly rather stay in. Euphi isn’t a dating app. It shows up after the match, when someone actually has to plan the thing. Hold the heart and ramble about the night, and it plans the whole evening around the Bay: where to go, how to get there, what it’ll cost, what to book. Your date only gets the vibe and what to wear, so the rest is a surprise. My friend Meisum built the brains. I made everything you see and tap: the brand, every screen, talking to the heart, and the night mode that kicks in when the sun sets in SF. It’s live, but we’re still user testing and squashing bugs, so it’s behind a password for now. Ask me and I’ll show you around.",
+    role:"Product design, brand, front-end",
+    thumb:"assets/thumbs/euphi_thumb.jpg", gallery:["assets/euphi/day.jpg","assets/euphi/night.jpg"],
+    url:"https://euphi.io", cta:"Visit euphi.io (password for now)", tags:["Product design","Brand","Next.js","React","TypeScript","Figma"] },
   { title:"Exhale", year:"Ongoing", kind:"UX case study", medium:"Screen", featured:true,
     sub:"A behavior-change app that auto-logs a habit with a clip-on sensor, then supports tapering off or quitting through friends-only pods.",
     blurb:"Most cutting-back apps assume everyone wants to quit. Exhale hands the choice back: take the red pill to taper or quit, or the blue pill to simply understand your patterns. Both run on the same auto-logged data, with small friends-only pods for support instead of a lecture.",
@@ -672,7 +678,7 @@ const PROJECTS = [
     thumb:"assets/thumbs/fail_safe_thumb.jpg", video:"assets/fail_safe.mp4", url:"", tags:["Loop timing","Pikimov"] },
 ];
 const LABORDER=["Absurd Optimism","Fail-Safe","For Summit"];
-const ORDER=["Infinite Regress","Exhale","The Mask Compliance Report","Corky Lee Zine"];
+const ORDER=["Euphi","Infinite Regress","Exhale","The Mask Compliance Report","Corky Lee Zine"];
 PROJECTS.sort((a,b)=>{ const x=ORDER.indexOf(a.title), y=ORDER.indexOf(b.title); return (x<0?99:x)-(y<0?99:y); });
 { const labs=PROJECTS.filter(p=>p.lab).sort((a,b)=>LABORDER.indexOf(a.title)-LABORDER.indexOf(b.title)); let k=0; PROJECTS.forEach((p,i)=>{ if(p.lab) PROJECTS[i]=labs[k++]; }); }
 const FIELD = [["lantern_street","Lantern street"],["river_night","River at night"],["lantern_trees","Lantern trees"],["green_lake","Green lake"],["edm_stage","Festival stage"],["cave_thumbsup","Cave, approved"]];
